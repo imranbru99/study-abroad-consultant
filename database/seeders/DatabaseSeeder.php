@@ -249,5 +249,7 @@ Staff: intake and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
